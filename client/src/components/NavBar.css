@@ -1,0 +1,33 @@
+#main-nav {
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    display: flex;
+    padding: 10px 20px;
+    justify-content: space-between;
+}
+
+#main-nav > h1 {
+    font-size: 36px;
+}
+
+#main-nav > ul {
+    width: 400px;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#main-nav > ul > li > a {
+    /* color: #FDFBF6; */
+    color: #333333;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#main-nav > ul > li > a:hover {
+    color: #810100;
+}
