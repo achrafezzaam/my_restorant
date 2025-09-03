@@ -1,0 +1,33 @@
+#meal-list {
+    box-sizing: border-box;
+    height: 100vh;
+    background-color: white;
+    padding-top: 140px;
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+}
+
+#meals-present {
+    padding-left: 160px;
+}
+
+#meal-list h3 {
+    font-size: 3em;
+}
+
+#meal-list p {
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+#meal-list button {
+    background-color: #333333;
+    color: #FDFBF6;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: 500;
+    border-radius: 5px;
+    width: 200px;
+    height: 60px;
+}

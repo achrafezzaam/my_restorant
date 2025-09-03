@@ -1,0 +1,25 @@
+#meals-list {
+    overflow: hidden;
+}
+
+#carousel {
+    white-space: nowrap;
+}
+
+#carousel-nav {
+    margin-top: 20px;
+    padding-right: 8vw;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#carousel-nav > button{
+    font-size: .8em;
+    background-color: #FDFBF6;
+    color: #333333;
+    border: 2px dashed #333333;
+    border-radius: 50%;
+    width: 3rem;
+    height: 3rem;
+    margin: 0 10px;
+}
