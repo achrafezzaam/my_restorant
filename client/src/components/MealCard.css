@@ -1,4 +1,4 @@
-#card {
+.meal-card {
     box-sizing: content-box;
     white-space: wrap;
     display: inline-block;
@@ -7,6 +7,6 @@
     height: 500px;
 }
 
-#card:hover {
+.meal-card:hover {
     box-shadow: 0 0 0 2px #333333;
 }

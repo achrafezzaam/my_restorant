@@ -1,0 +1,38 @@
+#reviews-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    min-height: 200px;
+}
+
+#reviews-list {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+}
+
+#review-nav {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    width: calc(100% - 4rem);
+    left: 2rem;
+}
+
+#review-nav button {
+    font-size: .8em;
+    background-color: #FDFBF6;
+    color: #333333;
+    border: 2px dashed #333333;
+    border-radius: 50%;
+    width: 3rem;
+    height: 3rem;
+    cursor: pointer;
+}
+
+#review-nav button:hover {
+    background-color: #333333;
+    color: #FDFBF6;
+}

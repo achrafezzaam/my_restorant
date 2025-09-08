@@ -2,7 +2,7 @@ import './MealCard.css';
 
 const MealCard = ({data}) => {
     return (
-        <div id="card">
+        <div className="meal-card">
             {/* <img src="" alt="" /> */}
             <h4>{data.title}</h4>
             <p>{data.content}</p>
