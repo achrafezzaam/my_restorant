@@ -1,0 +1,27 @@
+#about-us{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+#about_right > p {
+    width: 70%;
+    padding: 20px 0;
+}
+
+#about_right > button{
+    font-size: 1.2em;
+    font-weight: 500;
+    background-color: #FDFBF6;
+    color: #333333;
+    border: 2px dashed #333333;
+    border-radius: 5%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+#about_right > button:hover {
+    background-color: #333333;
+    color: #FDFBF6;
+    border: 2px solid #333333;
+    cursor: pointer;
+}

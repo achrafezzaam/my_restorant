@@ -10,3 +10,9 @@
 .meal-card:hover {
     box-shadow: 0 0 0 2px #333333;
 }
+
+#meal-list .meal-card button:hover {
+    background-color: #FDFBF6;
+    color: #333333;
+    border: 2px dashed #333333;
+}

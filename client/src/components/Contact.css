@@ -1,0 +1,29 @@
+#contact-container {
+    padding: 60px 0;
+}
+
+#contact-content {
+    width: 1600px;
+    border-radius: 10px;
+    margin: 0 auto;
+    padding: 40px;
+    border: 2px dashed #333333;
+}
+
+#contact-content > button{
+    font-size: 1.2em;
+    font-weight: 500;
+    background-color: #FDFBF6;
+    color: #333333;
+    border: 2px dashed #333333;
+    border-radius: 5%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+#contact-content > button:hover {
+    background-color: #333333;
+    color: #FDFBF6;
+    border: 2px solid #333333;
+    cursor: pointer;
+}

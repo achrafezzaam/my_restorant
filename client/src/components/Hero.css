@@ -32,3 +32,9 @@
     width: 200px;
     height: 60px;
 }
+
+#hero-section button:hover {
+    background-color: #FDFBF6;
+    border: 2px dashed #333333;
+    color: #333333;
+}

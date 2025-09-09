@@ -31,3 +31,14 @@
     width: 200px;
     height: 60px;
 }
+
+#meal-list button:hover {
+    background-color: #333333;
+    color: #FDFBF6;
+}
+
+#meals-present button:hover {
+    background-color: #FDFBF6;
+    color: #333333;
+    border: 2px dashed #333333;
+}
